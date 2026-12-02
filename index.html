@@ -15,8 +15,8 @@
   <meta content="CloudPendulum double-pendulum hardware at Chalmers" property="og:image:alt"/>
   <meta content="summary_large_image" name="twitter:card"/>
   <link href="static/images/workshop/favicon.svg" rel="icon" type="image/svg+xml"/>
-  <link href="static/css/index.css?v=cfb85bb037" rel="stylesheet"/>
-  <script defer="" src="static/js/index.js">
+  <link href="static/css/index.css?v=802aa802c3" rel="stylesheet"/>
+  <script defer="" src="static/js/index.js?v=d366e856f5">
   </script>
   <script type="application/ld+json">
    {"@context":"https://schema.org","@type":"EducationEvent","name":"Education and Research Using CloudPendulum Technology","startDate":"2026-11-24T09:00:00+01:00","endDate":"2026-11-25T16:00:00+01:00","eventAttendanceMode":"https://schema.org/MixedEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":[{"@type":"Place","name":"Centre Inria de l’Université de Lorraine — Bâtiment Ada Lovelace, Salle C103 Bertrand Schwartz","address":{"@type":"PostalAddress","streetAddress":"615 Rue du Jardin-Botanique","postalCode":"54600","addressLocality":"Villers-lès-Nancy","addressCountry":"FR"}},{"@type":"VirtualLocation","url":"https://visio.numerique.gouv.fr/ezx-wjxi-pai"}],"organizer":[{"@type":"Person","name":"Enrico Mingo Hoffman"},{"@type":"Person","name":"Fabio Amadio"}],"sponsor":{"@type":"Organization","name":"euROBIN","url":"https://www.eurobin-project.eu/"}}
@@ -56,6 +56,9 @@
      </a>
      <a href="#programme">
       Programme
+     </a>
+     <a href="#hackathon">
+      Agentic Control Hackathon
      </a>
      <a href="#venue">
       Venue
@@ -456,6 +459,36 @@
      <p class="programme-note">
       Hands-on sessions include optimal control and reinforcement learning on real hardware.
      </p>
+    </div>
+   </section>
+   <section aria-labelledby="hackathon-title" class="section shell" id="hackathon">
+    <div class="hackathon-layout">
+     <div class="hackathon-copy">
+      <h2 id="hackathon-title">
+       Agentic Control Hackathon
+      </h2>
+      <p>
+       On the second day of the workshop, we held a hackathon on agentic control. We challenged Claude to develop a controller that could swing up a Pendubot or an Acrobot. With direct access to simulators and physical robots, Claude could modify existing controllers and test its solutions in simulation and on hardware.
+      </p>
+      <h3>
+       Pendubot swing-up with MPC
+      </h3>
+      <p>
+       Claude found a solution by adapting an existing model predictive controller (MPC) and adding a balancing controller.
+      </p>
+      <a class="text-link" href="https://github.com/hucebot/cloud-pendulum-workshop/tree/main/hackathon/pendubot-mpc-swingup">
+       View code on GitHub <span aria-hidden="true">↗</span>
+      </a>
+     </div>
+     <figure class="hackathon-demo">
+      <video aria-labelledby="hackathon-video-caption" controls playsinline preload="none" poster="static/videos/hackathon/pendubot-mpc-swingup.jpg" width="1280" height="2276">
+       <source src="static/videos/hackathon/pendubot-mpc-swingup.mp4" type="video/mp4"/>
+       <a href="static/videos/hackathon/pendubot-mpc-swingup.mp4">Open the Pendubot video (MP4)</a>
+      </video>
+      <figcaption id="hackathon-video-caption">
+       Pendubot swing-up and balancing.
+      </figcaption>
+     </figure>
     </div>
    </section>
    <section class="section shell" id="venue">

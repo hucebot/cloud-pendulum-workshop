@@ -17,4 +17,4 @@ document.addEventListener('keydown', event => {
     menuButton.focus();
   }
 });
-window.matchMedia('(min-width: 601px)').addEventListener('change', closeMenu);
+window.matchMedia('(max-width: 680px)').addEventListener('change', closeMenu);

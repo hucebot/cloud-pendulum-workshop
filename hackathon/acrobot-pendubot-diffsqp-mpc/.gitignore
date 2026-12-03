@@ -1,0 +1,14 @@
+# Python environments and caches
+.venv/
+acrobot_mpc/CPvenv/
+__pycache__/
+*.pyc
+
+# Data: robot and sim logs, planned trajectories, sysid recordings, plots
+*.npz
+*.npy
+*.png
+data/
+
+# Keep the acrobot swing-up reference used by the README run commands
+!acrobot_mpc/swingup_4s_v15b.npz

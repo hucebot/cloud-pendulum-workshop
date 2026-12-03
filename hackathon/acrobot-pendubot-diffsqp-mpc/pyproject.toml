@@ -1,0 +1,24 @@
+[project]
+name = "cloudpendulum-workshop"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "diffsqp",
+    "cloud-pendulum-local",
+    "torch>=2.14.1",
+    "numpy>=2",
+    "scipy",
+    "pyyaml",
+    "matplotlib",
+]
+
+[tool.uv.sources]
+# diffsqp: supercharged branch
+diffsqp = { git = "ssh://git@github.com/itsikelis/diffsqp.git", rev = "dd159a572968ea836cab6d1a491ca7b4d79dff4d" }
+cloud-pendulum-local = { git = "https://github.com/hucebot/cloudpendulum-local", rev = "5a9c745f5cd1c42a2357ca1378ea3db163e45679" }
+torch = { index = "pytorch-cu132" }
+
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true

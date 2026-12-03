@@ -521,10 +521,9 @@ h2 {
 }
 .hackathon-layout {
   display:grid;
-  grid-template-columns:minmax(0,620px) minmax(0,280px);
-  justify-content:space-between;
-  align-items:center;
-  gap:clamp(28px,6vw,80px)
+  grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+  align-items:start;
+  gap:clamp(28px,5vw,64px)
 }
 .hackathon-copy p {
   margin-top:18px;
@@ -535,19 +534,28 @@ h2 {
   font-size:22px;
   font-weight:600
 }
-.hackathon-copy .text-link {
+.hackathon-copy .actions {
   margin-top:18px
+}
+.hackathon-demos {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(12px,2vw,24px);
+  max-width:540px
 }
 .hackathon-demo video {
   display:block;
   width:100%;
   height:auto;
+  aspect-ratio:9/16;
+  object-fit:contain;
   border-radius:4px;
   background:var(--ink)
 }
 .hackathon-demo figcaption {
   margin-top:10px;
   font-size:13px;
+  text-align:center;
   color:var(--muted)
 }
 .venue-grid {
@@ -806,6 +814,9 @@ h1 {
 @media(max-width:800px) {
   .nav-inner {
   height:76px
+}
+.hackathon-layout {
+  grid-template-columns:1fr
 }
 .nav-links {
   gap:12px;
@@ -1106,12 +1117,6 @@ h2 {
 .programme-grid,.venue-grid {
   grid-template-columns:1fr;
   gap:25px
-}
-.hackathon-layout {
-  grid-template-columns:1fr
-}
-.hackathon-demo {
-  max-width:280px
 }
 .section-heading {
   margin-bottom:28px

@@ -15,7 +15,7 @@
   <meta content="CloudPendulum double-pendulum hardware at Chalmers" property="og:image:alt"/>
   <meta content="summary_large_image" name="twitter:card"/>
   <link href="static/images/workshop/favicon.svg" rel="icon" type="image/svg+xml"/>
-  <link href="static/css/index.css?v=802aa802c3" rel="stylesheet"/>
+  <link href="static/css/index.css?v=1a422193c5" rel="stylesheet"/>
   <script defer="" src="static/js/index.js?v=d366e856f5">
   </script>
   <script type="application/ld+json">
@@ -474,21 +474,54 @@
        Pendubot swing-up with MPC
       </h3>
       <p>
-       Claude found a solution by adapting an existing model predictive controller (MPC) and adding a balancing controller.
+       Claude’s first solution adapts an existing model predictive controller and adds a balancing controller.
       </p>
-      <a class="text-link" href="https://github.com/hucebot/cloud-pendulum-workshop/tree/main/hackathon/pendubot-mpc-swingup">
-       View code on GitHub <span aria-hidden="true">↗</span>
-      </a>
+      <div class="actions">
+       <a class="text-link" href="https://github.com/hucebot/cloud-pendulum-workshop/blob/main/hackathon/pendubot-mpc-swingup/README.md">
+        README <span aria-hidden="true">↗</span>
+       </a>
+       <a class="text-link" href="https://github.com/hucebot/cloud-pendulum-workshop/tree/main/hackathon/pendubot-mpc-swingup">
+        Pendubot code <span aria-hidden="true">↗</span>
+       </a>
+      </div>
+      <h3>
+       Acrobot and Pendubot swing-up with diffsqp MPC
+      </h3>
+      <p>
+       The second solution combines offline trajectory optimization with model predictive control and fast feedback. It achieved swing-up on hardware in both configurations, with intermittent upright balancing.
+      </p>
+      <div class="actions">
+       <a class="text-link" href="https://github.com/hucebot/cloud-pendulum-workshop/blob/main/hackathon/acrobot-pendubot-diffsqp-mpc/README.md">
+        README <span aria-hidden="true">↗</span>
+       </a>
+       <a class="text-link" href="https://github.com/hucebot/cloud-pendulum-workshop/tree/main/hackathon/acrobot-pendubot-diffsqp-mpc/pendubot_mpc">
+        Pendubot code <span aria-hidden="true">↗</span>
+       </a>
+       <a class="text-link" href="https://github.com/hucebot/cloud-pendulum-workshop/tree/main/hackathon/acrobot-pendubot-diffsqp-mpc/acrobot_mpc">
+        Acrobot code <span aria-hidden="true">↗</span>
+       </a>
+      </div>
      </div>
-     <figure class="hackathon-demo">
-      <video aria-labelledby="hackathon-video-caption" controls playsinline preload="none" poster="static/videos/hackathon/pendubot-mpc-swingup.jpg" width="1280" height="2276">
-       <source src="static/videos/hackathon/pendubot-mpc-swingup.mp4" type="video/mp4"/>
-       <a href="static/videos/hackathon/pendubot-mpc-swingup.mp4">Open the Pendubot video (MP4)</a>
-      </video>
-      <figcaption id="hackathon-video-caption">
-       Pendubot swing-up and balancing.
-      </figcaption>
-     </figure>
+     <div class="hackathon-demos">
+      <figure class="hackathon-demo">
+       <video aria-labelledby="pendubot-video-caption" controls playsinline preload="none" poster="static/videos/hackathon/pendubot-mpc-swingup.jpg" width="1280" height="2276">
+        <source src="static/videos/hackathon/pendubot-mpc-swingup.mp4" type="video/mp4"/>
+        <a href="static/videos/hackathon/pendubot-mpc-swingup.mp4">Open the Pendubot video (MP4)</a>
+       </video>
+       <figcaption id="pendubot-video-caption">
+        Pendubot · MPC swing-up and balance
+       </figcaption>
+      </figure>
+      <figure class="hackathon-demo">
+       <video aria-labelledby="acrobot-video-caption" controls playsinline preload="none" poster="static/videos/hackathon/acrobot-agentic-ctrl.jpg" width="478" height="850">
+        <source src="static/videos/hackathon/acrobot-agentic-ctrl.mp4" type="video/mp4"/>
+        <a href="static/videos/hackathon/acrobot-agentic-ctrl.mp4">Open the Acrobot video (MP4)</a>
+       </video>
+       <figcaption id="acrobot-video-caption">
+        Acrobot · diffsqp MPC swing-up
+       </figcaption>
+      </figure>
+     </div>
     </div>
    </section>
    <section class="section shell" id="venue">
